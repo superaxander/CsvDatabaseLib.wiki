@@ -2,8 +2,8 @@ First download the library from <LINKCOMINGSOON> or clone the GitHub repository 
 
 Then add the library to your project.
 
-To start using the library first initialise a Database object.
-1. Import net.csvdatalib.Database
+To start using the library first initialise a Database object.  
+1. Import net.csvdatalib.Database  
 2. Create a new object:  
 `Database database = new Database(path)`  
 or  
